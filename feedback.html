@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Event Feedback</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+
+        <div class="logo">MJRPU</div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="event-details.html">Event Details</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="registration.html">Registration</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="announcements.html">Announcements</a>
+        </div>
+
+    </nav>
+</header>
+
+<main>
+
+    <section class="feedback">
+
+        <h1>Event Feedback</h1>
+
+        <form>
+            <label for="name">Name</label>
+
+<input 
+    type="text" 
+    id="name" 
+    name="name" 
+    placeholder="Enter your name"
+    required>
+    <label for="email">Email</label>
+
+<input 
+    type="email" 
+    id="email" 
+    name="email" 
+    placeholder="Enter your email"
+    required>
+
+    <label for="event">Select Event</label>
+
+<select id="event" name="event" required>
+
+    <option value="">Select Event</option>
+    <option value="tech-fest">Tech Fest</option>
+    <option value="sports-day">Sports Day</option>
+    <option value="cultural-fest">Cultural Fest</option>
+    <option value="career-workshop">Career Development Workshop</option>
+    <option value="convocation">Convocation Ceremony</option>
+    <option value="freshers-party">Fresher's Party</option>
+
+</select>
+<label>Rating</label>
+
+<input type="radio" id="rating1" name="rating" value="1">
+<label for="rating1">⭐</label>
+
+<input type="radio" id="rating2" name="rating" value="2">
+<label for="rating2">⭐⭐</label>
+
+<input type="radio" id="rating3" name="rating" value="3">
+<label for="rating3">⭐⭐⭐</label>
+
+<input type="radio" id="rating4" name="rating" value="4">
+<label for="rating4">⭐⭐⭐⭐</label>
+
+<input type="radio" id="rating5" name="rating" value="5">
+<label for="rating5">⭐⭐⭐⭐⭐</label>
+
+<br><br>
+<label>Feedback Category</label>
+
+<input type="checkbox" id="event" name="category" value="event">
+<label for="event">Event</label>
+
+<input type="checkbox" id="management" name="category" value="management">
+<label for="management">Management</label>
+
+<input type="checkbox" id="activities" name="category" value="activities">
+<label for="activities">Activities</label>
+
+<br><br>
+<label for="comments">Comments</label>
+
+<textarea 
+    id="comments" 
+    name="comments" 
+    rows="5" 
+    placeholder="Write your feedback here"
+    required></textarea>
+
+<br><br>
+<button type="submit">Submit Feedback</button>
+
+        </form>
+
+    </section>
+
+</main>
+
+</body>
+
+</html>

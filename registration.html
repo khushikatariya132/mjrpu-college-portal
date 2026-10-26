@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Event Registration</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+
+        <div class="logo">MJRPU</div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="event-details.html">Event Details</a>
+            <a href="timetable.html">Timetable</a>
+            <a href="registration.html">Registration</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="announcements.html">Announcements</a>
+        </div>
+
+    </nav>
+</header>
+
+<main>
+
+    <section class="registration">
+
+        <h1>Event Registration</h1>
+
+        <form>
+
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="fname" placeholder="Enter your first name">
+
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lname" placeholder="Enter your last name"><br><br>
+
+        <label for="email">Email</label>
+
+<input 
+    type="email" 
+    id="email" 
+    name="email" 
+    placeholder="Enter your email"
+    required><br><br>
+
+      <label for="phone">Phone Number</label>
+      <input 
+    type="tel" 
+    id="phone" 
+    name="phone" 
+    placeholder="Enter 10 digit mobile number"
+    pattern="[6-9][0-9]{9}"
+    maxlength="10"
+    required><br><br>
+
+<label for="dob">Date of Birth</label>
+<input type="date" id="dob" name="dob" required><br><br>
+<label>Gender</label>
+
+<input type="radio" id="male" name="gender" value="male">
+<label for="male">Male</label>
+
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Female</label>
+
+<input type="radio" id="other" name="gender" value="other">
+<label for="other">Other</label><br><br>
+<label for="department">Department</label>
+
+<select id="department" name="department">
+
+    <
+    <option value="mca">MCA</option>option value="">Select Department</option>
+    <option value="bca">BCA</option>
+    <option value="bba">BBA</option>
+    <option value="bcom">B.Com</option>
+    <option value="ba">BA</option>
+    <option value="bsc">B.Sc</option>
+    <option value="btech">B.Tech</option>
+    <option value="mba">MBA</option>
+
+</select>
+<label for="year">Year</label>
+
+<select id="year" name="year">
+
+    <option value="">Select Year</option>
+    <option value="1">1st Year</option>
+    <option value="2">2nd Year</option>
+    <option value="3">3rd Year</option>
+
+</select>
+<br><br>
+
+<label for="event">Select Event</label>
+
+<select id="event" name="event" required>
+
+    <option value="">Select Event</option>
+    <option value="tech-fest">Tech Fest </option>
+    <option value="sports-day">Sports Day</option>
+    <option value="cultural-fest">Cultural Fest</option>
+    <option value="career-workshop">Career Development Workshop</option>
+    <option value="convocation">Convocation Ceremony</option>
+    <option value="fresher's party">Fresher's Party</option>
+    <option value="fashion-passion">Fashion Passion</option>
+    <option value="dandiya-night">Dandiya Night</option>
+    <option value="youth-vibrance">Youth Vibrance</option>
+    <option value="Art Exibition">Art Exibition</option>
+
+</select>
+<br><br>
+
+<label for="address">Address</label>
+
+<textarea 
+    id="address" 
+    name="address" 
+    rows="4" 
+    placeholder="Enter your address"
+    required></textarea>
+    <br><br>
+
+<label for="student-id">Upload Student ID</label>
+
+<input 
+    type="file" 
+    id="student-id" 
+    name="student-id"
+    accept=".jpg,.jpeg,.png,.pdf"
+    required>
+
+    <br><br>
+
+<input 
+    type="checkbox" 
+    id="terms" 
+    name="terms" 
+    required>
+
+<label for="terms">I agree to the Terms and Conditions</label>
+
+<br><br>
+
+<button type="submit">Register</button>
+
+<button type="reset">Reset</button>
+
+ </form>
+
+    </section>
+
+</main>
+
+</body>
+
+</html>

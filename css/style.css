@@ -1,0 +1,659 @@
+ nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color:rgb(248, 238, 238);
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+}
+header {
+    background-color: rgb(64, 92, 122);
+}
+
+.nav-links a {
+    color: rgb(239, 231, 231);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color:rgb(241, 238, 73);
+}
+
+    .hero {
+    text-align: center;
+
+    padding: 50px 20px;
+    background-image: url('mjrpimage.jpg');
+    height: auto;
+    width: auto;
+    
+    background-color:rgb(199, 186, 236);
+    background-size: cover;
+    
+}
+
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+    
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero a {
+    display: inline-block;
+    background-color: rgb(26, 18, 18);
+    color:white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* Events Page */
+
+
+.events {
+    padding: 50px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.events h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    grid-column: 1 / -1;
+}
+.events article {
+    background-color: rgb(181, 192, 245);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.events article img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.events article h3 {
+    font-size: 22px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.events article p {
+    font-size: 15px;
+    margin: 5px 0;
+}
+.events article {
+    transition: 0.3s;
+}
+
+.events article:hover {
+    transform: translateY(-5px);
+}
+
+/* Announcements Page */
+
+
+.announcements  {
+    padding: 50px 20px;
+}
+.announcements h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.announcements article {
+    background-color: rgb(181, 192, 245);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+.announcements {
+    padding: 50px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+   gap: 20px;
+}
+.announcements h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    grid-column: 1 / -1;
+}
+.announcements article h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.announcements article p {
+    font-size: 15px;
+    margin: 0;
+}
+.announcements article {
+    transition: 0.3s;
+}
+
+.announcements article:hover {
+    transform: translateY(-5px);
+}
+
+/* Registration Page */
+
+
+.registration {
+    padding: 50px 20px;
+}
+
+.registration h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.registration form {
+    max-width: 600px;
+    margin: auto;
+    background-color: rgb(162, 236, 116);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.registration {
+    padding: 50px 20px;
+}
+
+.registration h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.registration form {
+    max-width: 600px;
+    margin: auto;
+    background-color: rgb(234, 243, 229);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.registration form input:not([type="radio"]):not([type="checkbox"]),
+.registration form select,
+.registration form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+.registration form input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+    margin-bottom: 0;
+}
+.registration form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.registration form button[type="submit"] {
+    background-color: #222;
+    color: white;
+}
+
+.registration form button[type="reset"] {
+    background-color: #ddd;
+    color: #222;
+}
+.registration form button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+    transition: 0.3s;
+}
+.registration form input:focus,
+.registration form select:focus,
+.registration form textarea:focus {
+    outline: none;
+    border-color: #222;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+.registration form input:invalid,
+.registration form select:invalid,
+.registration form textarea:invalid {
+    border-color: red;
+}
+
+.registration form input:valid,
+.registration form select:valid,
+.registration form textarea:valid {
+    border-color: green;
+}
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .registration {
+        padding: 30px 15px;
+    }
+
+    .registration form {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    /* Feedback Page */
+
+}
+.feedback {
+    padding: 50px 20px;
+}
+
+.feedback h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.feedback form {
+    max-width: 600px;
+    margin: auto;
+    background-color: rgb(181, 192, 245);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.feedback form button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #222;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+.feedback form button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+    transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+
+    .feedback {
+        padding: 30px 15px;
+    }
+
+    .feedback form {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+}
+
+   
+/* Announcements Page */
+
+.announcements {
+    padding: 50px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Page Heading */
+
+.announcements h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+    grid-column: 1 / -1;
+    color: #222;
+}
+
+/* Announcement Cards */
+
+.announcements article {
+    background-color: rgb(181, 192, 245);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+/* Card Heading */
+
+.announcements article h2 {
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+/* Card Description */
+
+.announcements article p {
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 0 10px;
+}
+
+/* Hover Effect */
+
+.announcements article:hover {
+    transform: translateY(-5px);
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+    .announcements {
+        grid-template-columns: 1fr;
+        padding: 30px 15px;
+    }
+
+    .announcements h1 {
+        font-size: 26px;
+    }
+}
+
+
+/* Event Details Page */
+
+.event-details {
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.event-details h1,
+.event-details > p {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.event-details h1 {
+    font-size: 32px;
+    margin-bottom: 0;
+}
+
+.event-details > p {
+    margin-top: 0;
+}
+
+.event-details article {
+    background-color: rgb(181, 192, 245);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.event-details article:hover {
+    transform: translateY(-5px);
+}
+
+.event-details article h2 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.event-details article p {
+    line-height: 1.6;
+}
+
+.event-details article a {
+    display: inline-block;
+    background-color: #222;
+    color: white;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.event-details article a:hover {
+    background-color: #444;
+}
+
+.status-open {
+    color: green;
+    font-weight: bold;
+}
+
+.status-soon {
+    color: #db1717;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+
+/* Timetable Page */
+
+
+.timetable {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.timetable h1 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.timetable > p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.timetable table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.timetable th {
+    background-color: #222;
+    color: white;
+    padding: 15px;
+}
+
+.timetable td {
+    border: 1px solid #ccc;
+    padding: 14px;
+    color: #222;
+}
+
+.timetable tbody tr:nth-child(even) {
+    background-color: #eaf4e5;
+}
+
+.timetable tbody tr:hover {
+    background-color: #d4edc9;
+}
+
+@media (max-width: 768px) {
+    .timetable {
+        overflow-x: auto;
+    }
+
+    .timetable table {
+        min-width: 650px;
+    }
+}
+
+
+/* Course Selection */
+.course-selection {
+    text-align: center;
+    margin: 25px auto;
+    padding: 20px;
+}
+
+.course-selection label {
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+#course {
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #888;
+    border-radius: 6px;
+    background-color: white;
+    color: #222;
+    width: 200px;
+    max-width: 100%;
+}
+
+/* Course Selection */
+.course-selection {
+    text-align: center;
+    padding: 30px 20px;
+    margin: 20px auto;
+}
+
+.course-selection h2 {
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.course-selection a {
+    display: inline-block;
+    background-color: #54c538;
+    color: #111;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 6px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.course-selection a:hover {
+    background-color: #222;
+    color: white;
+}
+
+
+
+/* Timetable Design */
+
+
+.course-timetable {
+    padding: 25px 20px;
+    margin: 20px auto;
+    max-width: 1000px;
+}
+
+.course-timetable h2 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 25px;
+}
+
+.course-timetable h3 {
+    color: #222;
+    margin-top: 30px;
+}
+
+.course-timetable table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: white;
+}
+
+.course-timetable th {
+    background-color: #222;
+    color: white;
+    padding: 14px;
+}
+
+.course-timetable td {
+    border: 1px solid #ccc;
+    padding: 14px;
+    text-align: center;
+    color: #222;
+}
+
+.course-timetable tr:nth-child(even) {
+    background-color: #eaf4e5;
+}
+
+.course-timetable tr:hover {
+    background-color: #f2f230;
+}
+
+/* Mobile Screen */
+@media (max-width: 600px) {
+    .course-timetable {
+        overflow-x: auto;
+    }
+
+    .course-timetable table {
+        min-width: 550px;
+    }
+}
+
+.course-timetable {
+    display: none;
+}
+
+.course-timetable:target {
+    display: block;
+}
+
+.course-selection a {
+    display: inline-block;
+    background-color: lightblue;
+    color: #111;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 6px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.course-selection a:hover {
+    background-color:blue(188,192,245);
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+
+
+
+
